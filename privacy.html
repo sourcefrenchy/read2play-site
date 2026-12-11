@@ -22,7 +22,7 @@
     <main class="narrow">
         <article class="doc panel">
             <h1>Privacy Policy</h1>
-            <p class="updated">Last updated: November 2026</p>
+            <p class="updated">Last updated: December 2026</p>
 
             <h2>Overview</h2>
             <p>Read 2 Play has no servers of its own, no analytics, no ads, no tracking, and no third-party SDKs. Everything the app records stays on your devices and in your own iCloud account. The one exception is the optional reading leaderboard. It is off by default. If a parent turns it on for a child, a small record is published to a shared database that other Read 2 Play users can see. That record is described below.</p>
@@ -38,7 +38,7 @@
 
             <p><strong>What is published.</strong> For each child it is turned on for, the app saves one record to the public database of Read 2 Play's iCloud (CloudKit) container, which Apple hosts. The record contains:</p>
             <ul>
-                <li>A nickname. When you turn the leaderboard on, the nickname starts out as the name you gave your child in the app and is published straight away. Change it in Ranking Settings to something that isn't your child's real name; the new nickname replaces the old one.</li>
+                <li>A nickname. Since version 2.1, the nickname starts as a made-up name like "Brave Otter 42" that a parent can change, and the app refuses a nickname containing the child's name. In earlier versions it started as the name you gave your child in the app, so please check it in Ranking Settings; a new nickname replaces the old one.</li>
                 <li>A city name, only if you enter one or choose a suggested one, plus that city's country (shown as a flag). You can hide the city at any time.</li>
                 <li>One emoji avatar.</li>
                 <li>A points score earned from reading, books, and creature collection, and the child's average reading minutes per day over the last 7 days.</li>
@@ -52,8 +52,8 @@
 
             <p><strong>How long it is kept, and how to remove it.</strong> A record stays published until it is removed. The app sends a delete request when you turn the leaderboard off for a child, tap "Remove [name] from the leaderboard", or use Delete Everything. Please note:</p>
             <ul>
-                <li>Removal needs an internet connection and must be done on a device signed in to the same iCloud account that first published the record. If it can't reach iCloud at that moment, the record may stay published even though the switch shows off.</li>
-                <li>Removing a child under Manage Kids, or deleting the app, does not remove a published record. Turn the leaderboard off for that child first.</li>
+                <li>Removal needs an internet connection and a device signed in to the same iCloud account that first published the record. Since version 2.1, if it can't reach iCloud at that moment, the app tells you and keeps retrying each time it opens until iCloud confirms the deletion.</li>
+                <li>Since version 2.1, removing a child under Manage Kids also removes their record. Deleting the app stops the retries and does not remove a published record, so turn the leaderboard off first.</li>
                 <li>If a record was left behind, or you want us to delete one, email us with the nickname and city shown on the leaderboard and we will delete it.</li>
             </ul>
 
@@ -61,13 +61,13 @@
             <p>We never send data to advertisers, analytics companies, or other third parties. There are no ads, and no crash reporting that sends data off your device. Apple provides iCloud, CloudKit, location lookup, and the App Store, under Apple's own privacy policy.</p>
 
             <h2>Children's Privacy (COPPA)</h2>
-            <p>Read 2 Play is designed for children and all purchases sit behind a parent PIN. Outside the leaderboard, a child's data never leaves your devices and your own iCloud. The leaderboard is off by default, can only be turned on by a parent with the PIN, and never publishes a child's age, photos, exact location, or contact details. Because the nickname starts as the name entered in the app, please choose a nickname that isn't your child's real name. A parent can review what is published in Ranking Settings, and can remove it, or ask us to delete it, at any time.</p>
+            <p>Read 2 Play is designed for children and all purchases sit behind a parent PIN. Outside the leaderboard, a child's data never leaves your devices and your own iCloud. The leaderboard is off by default, can only be turned on by a parent with the PIN, and never publishes a child's age, photos, exact location, or contact details. Since version 2.1 the nickname starts as a made-up name and can never contain the child's name. A parent can review what is published in Ranking Settings, and can remove it, or ask us to delete it, at any time.</p>
 
             <h2>In-App Purchases</h2>
             <p>Read 2 Play offers an optional one-time lifetime purchase (Read 2 Play+) processed by Apple through the App Store. We do not collect or store any payment information.</p>
 
             <h2>Data Deletion</h2>
-            <p>You can permanently delete all app data from Settings, then Account &amp; Security, then Delete Everything. This removes the published leaderboard records (see the notes above) and then erases all data on the device. Deleting the app removes local data but leaves any published leaderboard record in place.</p>
+            <p>You can permanently delete all app data from Settings, then Account &amp; Security, then Delete Everything. This removes the published leaderboard records (see the notes above) and then erases all data on the device. If the device is offline, the app tells you and keeps retrying each time it opens. Deleting the app removes local data but leaves any published leaderboard record in place.</p>
 
             <div class="highlight">
                 <p>In short: your data stays on your devices and in your own iCloud. The only thing that can leave is the leaderboard record (nickname, optional city and country, emoji, score, and average reading minutes), and only for a child a parent turned it on for.</p>
