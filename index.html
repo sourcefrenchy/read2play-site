@@ -25,23 +25,32 @@
             <a href="support.html">Support</a>
             <a href="privacy.html">Privacy</a>
         </nav>
+        <a class="store-btn store-btn--top" href="https://apps.apple.com/app/id6759507366">
+            <img src="apple-touch-icon.png" alt="">
+            <span><small>Download on the</small><strong>App Store</strong></span>
+        </a>
     </header>
 
-    <main id="main">
-        <!-- First screen: the pitch, the cards and how it works, all above the fold on a laptop. -->
-        <section class="hero" aria-labelledby="hero-title">
-            <div class="hero-copy">
+    <!-- On a laptop the whole page is one screen: four columns, then a slim download bar. -->
+    <main id="main" class="stage">
+        <section class="col col-pitch" aria-labelledby="hero-title">
+            <div class="pitch-top">
                 <h1 id="hero-title">Reading earns screen time.</h1>
                 <p class="lead">Kids bank minutes by reading, then spend them on games. Every page they read unlocks collectible creature cards and real battles.</p>
-                <div class="cta-row">
-                    <a class="store-btn" href="https://apps.apple.com/app/id6759507366">
-                        <img src="apple-touch-icon.png" alt="">
-                        <span><small>Download on the</small><strong>App Store</strong></span>
-                    </a>
-                    <p class="fine">Free for iPhone and iPad.<br>Optional one-time upgrade. No ads.</p>
-                </div>
+                <p class="fine">Free for iPhone and iPad. Optional one-time upgrade. No ads.</p>
             </div>
 
+            <div class="how" aria-labelledby="how-title">
+                <h2 id="how-title">How it works <span>Set up in a minute, no account needed.</span></h2>
+                <ol class="path">
+                    <li><b>1</b><div><h3>Parent sets up</h3><p>Create a PIN, add your kids and set each one's rule, like 15 min reading = 10 min play.</p></div></li>
+                    <li><b>2</b><div><h3>Kids tap Read</h3><p>Reading time fills their bank and unlocks creature cards along the way.</p></div></li>
+                    <li><b>3</b><div><h3>Kids tap Play</h3><p>They spend what they earned, with a friendly chime when time is up.</p></div></li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="col col-cards" aria-labelledby="creatures-title">
             <div class="hand" aria-label="A hand of creature cards from the app">
                 <figure class="tcard" style="--i:0; --el:#2B95D6">
                     <div class="tcard-name"><span>Surfturtle</span><span aria-hidden="true">💧</span></div>
@@ -69,73 +78,55 @@
                     <figcaption>Earth, Defender</figcaption>
                 </figure>
             </div>
-
-            <div class="how" aria-labelledby="how-title">
-                <h2 id="how-title">How it works <span>Set up in a minute, no account needed.</span></h2>
-                <ol class="path">
-                    <li><b>1</b><div><h3>Parent sets up</h3><p>Create a PIN, add your kids and set each one's rule, like 15 min reading = 10 min play.</p></div></li>
-                    <li><b>2</b><div><h3>Kids tap Read</h3><p>Reading time fills their bank and unlocks creature cards along the way.</p></div></li>
-                    <li><b>3</b><div><h3>Kids tap Play</h3><p>They spend what they earned, with a friendly chime when time is up.</p></div></li>
-                </ol>
+            <div class="collection">
+                <h3 id="creatures-title"><span class="big-num">300</span> creatures</h3>
+                <p>Reading milestones unlock trading-card creatures, each with its own picture. Kids at the same level get different cards, so every collection is their own.</p>
             </div>
         </section>
 
-        <section class="binder" aria-labelledby="shots-title">
-            <div class="wrap binder-head">
-                <h2 id="shots-title">See it in action <span>Built for kids, run by parents.</span></h2>
-                <div class="rail-buttons">
-                    <button type="button" class="rail-btn" data-dir="-1" aria-label="Previous screenshots" aria-controls="rail">‹</button>
-                    <button type="button" class="rail-btn" data-dir="1" aria-label="Next screenshots" aria-controls="rail">›</button>
-                </div>
-            </div>
+        <section class="col col-shots" aria-labelledby="shots-title">
+            <h2 id="shots-title">See it in action <span>Built for kids, run by parents.</span></h2>
             <div class="rail" id="rail" tabindex="0" aria-label="App screenshots, scroll sideways">
-                <img src="shots/01_home.jpg" alt="Home screen: each kid's next creature with Read and Play buttons" loading="lazy">
-                <img src="shots/02_parent.jpg" alt="Manage Kids: each kid's reading to play rule, protected by the parent PIN" loading="lazy">
-                <img src="shots/03_creatures.jpg" alt="A collection of creature trading cards" loading="lazy">
+                <img src="shots/01_home.jpg" alt="Home screen: each kid's next creature with Read and Play buttons">
                 <img src="shots/04_battle.jpg" alt="A creature battle: both fighters roll a die before the hits, a 6 is a critical hit" loading="lazy">
+                <img src="shots/03_creatures.jpg" alt="A collection of creature trading cards" loading="lazy">
+                <img src="shots/02_parent.jpg" alt="Manage Kids: each kid's reading to play rule, protected by the parent PIN" loading="lazy">
                 <img src="shots/05_army.jpg" alt="Build your army: pick the creatures for a battle" loading="lazy">
                 <img src="shots/05_book.jpg" alt="Brain Boost question after finishing a book: a world capital with a continent hint" loading="lazy">
                 <img src="shots/06_stats.jpg" alt="Weekly reading progress with minutes per day" loading="lazy">
             </div>
+            <div class="rail-controls">
+                <button type="button" class="rail-btn" data-dir="-1" aria-label="Previous screenshot" aria-controls="rail">‹</button>
+                <span class="rail-count" aria-live="polite">1 / 7</span>
+                <button type="button" class="rail-btn" data-dir="1" aria-label="Next screenshot" aria-controls="rail">›</button>
+            </div>
         </section>
 
-        <section class="features wrap" id="features" aria-labelledby="features-title">
+        <section class="col col-features" id="features" aria-labelledby="features-title">
             <h2 id="features-title">Why kids love it <span>And why parents keep it on the home screen.</span></h2>
-
-            <div class="features-grid">
-                <article class="collection">
-                    <div class="collage" aria-hidden="true">
-                        <img src="cards/240.jpg" alt=""><img src="cards/250.jpg" alt=""><img src="cards/242.jpg" alt=""><img src="cards/243.jpg" alt="">
-                        <img src="cards/247.jpg" alt=""><img src="cards/244.jpg" alt=""><img src="cards/273.jpg" alt=""><img src="cards/248.jpg" alt="">
-                    </div>
-                    <h3><span class="big-num">300</span> creatures</h3>
-                    <p>Reading milestones unlock trading-card creatures, each with its own picture. Kids at the same level get different cards, so every collection is their own.</p>
-                </article>
-
-                <ul class="perks">
-                    <li><span class="perk-ico" aria-hidden="true">📖</span><div><h3>You set the rules</h3><p>Choose each kid's rule in plain words, like 15 min reading = 10 min play. Everything is protected by your parent PIN.</p></div></li>
-                    <li><span class="perk-ico" aria-hidden="true">⚔️</span><div><h3>Real battles</h3><p>Build an army, then three rounds of choices: pick a creature, Strike, Guard or a Special, and watch the dice roll before every hit. Guard blocks and hits back, Healing Light heals and shields. Underdog Spirit keeps younger siblings in the game.</p></div></li>
-                    <li><span class="perk-ico" aria-hidden="true">🧮</span><div><h3>Brain Boost</h3><p>Finishing a book earns a one-of-a-kind Book Rare card after a quick question: math, world capitals, US state capitals or flags, set to each child's level.</p></div></li>
-                    <li><span class="perk-ico" aria-hidden="true">📈</span><div><h3>See their progress</h3><p>Reading this week, minutes per day, streaks and books finished, all on one screen.</p></div></li>
-                    <li><span class="perk-ico" aria-hidden="true">🔒</span><div><h3>Private by design</h3><p>No accounts, ads, analytics or tracking. Data stays on your device and your own iCloud. The family leaderboard is optional and off by default.</p></div></li>
-                </ul>
-            </div>
-        </section>
-
-        <section class="final" aria-labelledby="final-title">
-            <div class="final-inner">
-                <img class="mascot" src="icon-600.jpg" alt="The Read 2 Play dragon reading a book" loading="lazy">
-                <div class="final-copy">
-                    <h2 id="final-title">Turn reading into the best part of the day</h2>
-                    <p>Free to download. Upgrade once for every creature, battles and unlimited kids. No subscriptions.</p>
-                </div>
-                <a class="store-btn" href="https://apps.apple.com/app/id6759507366">
-                    <img src="apple-touch-icon.png" alt="">
-                    <span><small>Download on the</small><strong>App Store</strong></span>
-                </a>
-            </div>
+            <ul class="perks">
+                <li><span class="perk-ico" aria-hidden="true">📖</span><div><h3>You set the rules</h3><p>Choose each kid's rule in plain words, like 15 min reading = 10 min play. Everything is protected by your parent PIN.</p></div></li>
+                <li><span class="perk-ico" aria-hidden="true">⚔️</span><div><h3>Real battles</h3><p>Build an army, then three rounds of choices: pick a creature, Strike, Guard or a Special, and watch the dice roll before every hit. Guard blocks and hits back, Healing Light heals and shields. Underdog Spirit keeps younger siblings in the game.</p></div></li>
+                <li><span class="perk-ico" aria-hidden="true">🧮</span><div><h3>Brain Boost</h3><p>Finishing a book earns a one-of-a-kind Book Rare card after a quick question: math, world capitals, US state capitals or flags, set to each child's level.</p></div></li>
+                <li><span class="perk-ico" aria-hidden="true">📈</span><div><h3>See their progress</h3><p>Reading this week, minutes per day, streaks and books finished, all on one screen.</p></div></li>
+                <li><span class="perk-ico" aria-hidden="true">🔒</span><div><h3>Private by design</h3><p>No accounts, ads, analytics or tracking. Data stays on your device and your own iCloud. The family leaderboard is optional and off by default.</p></div></li>
+            </ul>
         </section>
     </main>
+
+    <section class="final" aria-labelledby="final-title">
+        <div class="final-inner">
+            <img class="mascot" src="icon-600.jpg" alt="The Read 2 Play dragon reading a book">
+            <div class="final-copy">
+                <h2 id="final-title">Turn reading into the best part of the day</h2>
+                <p>Free to download. Upgrade once for every creature, battles and unlimited kids. No subscriptions.</p>
+            </div>
+            <a class="store-btn" href="https://apps.apple.com/app/id6759507366">
+                <img src="apple-touch-icon.png" alt="">
+                <span><small>Download on the</small><strong>App Store</strong></span>
+            </a>
+        </div>
+    </section>
 
     <footer class="site-footer">
         <nav aria-label="Footer">
@@ -150,13 +141,23 @@
 
     <script>
     (function () {
-        // Screenshot rail: the arrow buttons page through the screenshots.
+        // Screenshot carousel: arrows page by one screenshot, the counter follows scrolling.
         var rail = document.getElementById('rail');
+        var count = document.querySelector('.rail-count');
+        var shots = rail.querySelectorAll('img');
+        function step() { return shots[1] ? shots[1].offsetLeft - shots[0].offsetLeft : rail.clientWidth; }
         document.querySelectorAll('.rail-btn').forEach(function (b) {
             b.addEventListener('click', function () {
-                rail.scrollBy({ left: Number(b.dataset.dir) * rail.clientWidth * 0.8, behavior: 'smooth' });
+                var dir = Number(b.dataset.dir);
+                var atEnd = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 4;
+                if (dir > 0 && atEnd) { rail.scrollTo({ left: 0, behavior: 'smooth' }); return; }
+                rail.scrollBy({ left: dir * step(), behavior: 'smooth' });
             });
         });
+        rail.addEventListener('scroll', function () {
+            var i = Math.min(shots.length, Math.round(rail.scrollLeft / step()) + 1);
+            count.textContent = i + ' / ' + shots.length;
+        }, { passive: true });
 
         // The hand of cards tilts toward the pointer with a holo shine (not under Reduce Motion).
         if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
